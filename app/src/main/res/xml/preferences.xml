@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory app:title="Player Settings">
+        <SwitchPreferenceCompat
+            app:key="hardware_acceleration"
+            app:title="Hardware Acceleration"
+            app:summary="Use hardware acceleration for video playback"
+            app:defaultValue="true" />
+
+        <SwitchPreferenceCompat
+            app:key="auto_play"
+            app:title="Auto Play"
+            app:summary="Automatically play videos when opened"
+            app:defaultValue="true" />
+
+        <ListPreference
+            app:key="default_orientation"
+            app:title="Default Orientation"
+            app:summary="Choose the default orientation for video playback"
+            app:entries="@array/orientation_entries"
+            app:entryValues="@array/orientation_values"
+            app:defaultValue="landscape" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="Subtitle Settings">
+        <SwitchPreferenceCompat
+            app:key="enable_subtitles"
+            app:title="Enable Subtitles"
+            app:summary="Show subtitles when available"
+            app:defaultValue="true" />
+
+        <ListPreference
+            app:key="subtitle_text_size"
+            app:title="Subtitle Text Size"
+            app:summary="Choose the size of subtitle text"
+            app:entries="@array/text_size_entries"
+            app:entryValues="@array/text_size_values"
+            app:defaultValue="medium" />
+
+        <ListPreference
+            app:key="subtitle_text_color"
+            app:title="Subtitle Text Color"
+            app:summary="Choose the color of subtitle text"
+            app:entries="@array/text_color_entries"
+            app:entryValues="@array/text_color_values"
+            app:defaultValue="white" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="Storage">
+        <Preference
+            app:key="clear_cache"
+            app:title="Clear Cache"
+            app:summary="Clear temporary files and cache" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="About">
+        <Preference
+            app:key="app_version"
+            app:title="App Version"
+            app:summary="1.0.0" />
+    </PreferenceCategory>
+
+</PreferenceScreen>
+
