@@ -7,7 +7,7 @@ YS来源于一个同学的名字。
 
 * 字幕功能没有完成
 
-> [!CAUTION]
+> [!WARNING]
 > 不要查看本项目的代码，否则你将会被笑死
-> AndroidManifest.xml是乱写的,国内厂商自带的文件管理是无法载入视频文件的(必须使用第三方或者Android系统的"文件")
+> AndroidManifest.xml是乱写的,文件管理的content://是无法载入视频文件的(必须使用第三方或者Android系统的"文件")
 > 中英混合项目
